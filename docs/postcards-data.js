@@ -48,6 +48,64 @@ window.POSTCARDS = {
    ]
   },
   {
+   "folder": "switzerland-2025",
+   "name": "switzerland",
+   "year": 2025,
+   "continent": "europe",
+   "cities": [
+    {
+     "folder": "01-switzerland",
+     "name": "switzerland",
+     "caption": "switzerland",
+     "lat": 46.8,
+     "lng": 8.23,
+     "stamp": "matterhorn",
+     "postcards": [
+      {
+       "photo": "R0000039.JPG",
+       "note": "rugged mountain peaks rising sharply over the winding green valleys."
+      },
+      {
+       "photo": "IMG_0494.jpg",
+       "note": "bright blue alpine lakes right outside a charming white house."
+      },
+      {
+       "photo": "R0000085.JPG",
+       "note": "reaching up toward the open sky on a grassy mountain slope."
+      },
+      {
+       "photo": "R0000099.JPG",
+       "note": "crystal clear river rushing through steep vertical rock walls."
+      },
+      {
+       "photo": "R0000113.JPG",
+       "note": "a brilliant rainbow arced right over the cozy mountain village."
+      },
+      {
+       "photo": "R0000123.JPG",
+       "note": "snow capped peaks towering over wooden chalets nestled in the trees."
+      },
+      {
+       "photo": "R0000151.JPG",
+       "note": "flashing a peace sign with the alpine peaks behind me."
+      },
+      {
+       "photo": "R0000237.JPG",
+       "note": "taking a moment to soak in the dramatic mountain views together."
+      },
+      {
+       "photo": "R0000256.JPG",
+       "note": "cows grazing peacefully in a green pasture beneath snowy peaks."
+      },
+      {
+       "photo": "R0000316.JPG",
+       "note": "smiling in the soft evening light near the mountain trails."
+      }
+     ]
+    }
+   ]
+  },
+  {
    "folder": "cancun-2026",
    "name": "cancun",
    "year": 2026,
@@ -308,62 +366,116 @@ window.POSTCARDS = {
    ]
   },
   {
-   "folder": "switzerland-2025",
-   "name": "switzerland",
-   "year": 2025,
-   "continent": "europe",
+   "folder": "new-york-2026",
+   "name": "new york",
+   "year": 2026,
    "cities": [
     {
-     "folder": "01-switzerland",
-     "name": "switzerland",
-     "caption": "switzerland",
-     "lat": 46.8,
-     "lng": 8.23,
-     "stamp": "matterhorn",
+     "folder": "01-new-york",
+     "name": "new york",
+     "caption": "new york city",
+     "lat": 40.7128,
+     "lng": -74.006,
+     "stamp": "city",
      "postcards": [
       {
-       "photo": "R0000039.JPG",
-       "note": "rugged mountain peaks rising sharply over the winding green valleys."
+       "photo": "R0003418.JPG",
+       "note": "we walked all over brooklyn and soho in these boots until our feet hurt so bad."
       },
       {
-       "photo": "IMG_0494.jpg",
-       "note": "bright blue alpine lakes right outside a charming white house."
+       "photo": "R0003425.JPG",
+       "note": "we stopped on a manhattan street corner for a quick pic before grabbing more food."
       },
       {
-       "photo": "R0000085.JPG",
-       "note": "reaching up toward the open sky on a grassy mountain slope."
+       "photo": "R0003463.JPG",
+       "note": "we couldn't stop laughing while walking around the neighborhood together today."
       },
       {
-       "photo": "R0000099.JPG",
-       "note": "crystal clear river rushing through steep vertical rock walls."
+       "photo": "R0003477.JPG",
+       "note": "we carried an umbrella everywhere because the weather kept changing on us."
       },
       {
-       "photo": "R0000113.JPG",
-       "note": "a brilliant rainbow arced right over the cozy mountain village."
+       "photo": "R0003499.JPG",
+       "note": "we found this peaceful park with ducks and water to take a break from walking."
       },
       {
-       "photo": "R0000123.JPG",
-       "note": "snow capped peaks towering over wooden chalets nestled in the trees."
+       "photo": "R0003548.JPG",
+       "note": "we grabbed iced green drinks and took a photo of them because they looked so good."
       },
       {
-       "photo": "R0000151.JPG",
-       "note": "flashing a peace sign with the alpine peaks behind me."
+       "photo": "R0003560.JPG",
+       "note": "we stopped for pizza and took a picture of our slice before eating it right up."
       },
       {
-       "photo": "R0000237.JPG",
-       "note": "taking a moment to soak in the dramatic mountain views together."
-      },
-      {
-       "photo": "R0000256.JPG",
-       "note": "cows grazing peacefully in a green pasture beneath snowy peaks."
-      },
-      {
-       "photo": "R0000316.JPG",
-       "note": "smiling in the soft evening light near the mountain trails."
+       "photo": "R0003678.JPG",
+       "note": "we got this amazing view of the manhattan bridge and the skyline today."
       }
      ]
     }
-   ]
+   ],
+   "continent": "north america"
+  },
+  {
+   "folder": "utah-2026",
+   "name": "utah",
+   "year": 2026,
+   "cities": [
+    {
+     "folder": "01-utah",
+     "name": "utah",
+     "caption": "utah",
+     "lat": 39.32,
+     "lng": -111.0937,
+     "stamp": "mountain",
+     "postcards": [
+      {
+       "photo": "R0003872.JPG",
+       "note": "we stopped by this western town spot in the desert and the red rocks were unreal."
+      },
+      {
+       "photo": "R0004017.JPG",
+       "note": "standing out here with these massive red rock mesas made us feel so tiny."
+      },
+      {
+       "photo": "R0004049.JPG",
+       "note": "took a breather on the rocks after hiking and just stared at the red canyons."
+      },
+      {
+       "photo": "R0004126.JPG",
+       "note": "the view from up here looking down at the red rock valley was so wild."
+      },
+      {
+       "photo": "R0004176.JPG",
+       "note": "staring out at this giant red canyon was easily one of the best highlights."
+      },
+      {
+       "photo": "R0004183.JPG",
+       "note": "catching the glow on the red mountains right by the water was so peaceful."
+      },
+      {
+       "photo": "R0004201.JPG",
+       "note": "we loved exploring the red rock country and eating bison burgers on this trip."
+      },
+      {
+       "photo": "R0004321.JPG",
+       "note": "hiking through the canyon with the stream flowing past the red walls was amazing."
+      },
+      {
+       "photo": "R0004333.JPG",
+       "note": "walking right through the narrows with water up to our knees felt so cold and exhilarating."
+      },
+      {
+       "photo": "R0004380.JPG",
+       "note": "the river winding through the red cliffs and green trees was so pretty."
+      },
+      {
+       "photo": "R0004424.JPG",
+       "note": "all the fall leaves turning orange against the red rock canyon walls looked so gorgeous."
+      }
+     ]
+    }
+   ],
+   "continent": "north america"
   }
  ]
 };
